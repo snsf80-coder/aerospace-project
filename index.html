@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Aerospace Reference Project</title>
+
+<style>
+/* -------- GLOBAL -------- */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color:#fff;
+  background:
+    linear-gradient(rgba(0,0,0,.9), rgba(0,0,0,.96)),
+    url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa");
+  background-size:cover;
+  background-attachment:fixed;
+}
+
+/* -------- NAVBAR -------- */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:rgba(0,0,0,.65);
+  backdrop-filter:blur(8px);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+nav .logo{
+  letter-spacing:3px;
+  font-weight:bold;
+}
+
+nav button{
+  background:#1da1f2;
+  border:none;
+  color:#fff;
+  padding:8px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* -------- HERO -------- */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  animation:fadeIn 2s ease;
+}
+
+.hero h1{
+  font-size:52px;
+  letter-spacing:3px;
+}
+
+.hero p{
+  color:#ccc;
+  margin-top:15px;
+  font-size:18px;
+}
+
+/* -------- SECTIONS -------- */
+.section{
+  width:85%;
+  margin:90px auto;
+  background:rgba(18,18,18,.85);
+  padding:40px;
+  border-radius:14px;
+  border-left:4px solid #1da1f2;
+  animation:fadeUp 1.5s ease;
+}
+
+.section h2{
+  color:#1da1f2;
+  margin-bottom:20px;
+}
+
+/* -------- BOOKS -------- */
+.books{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:rgba(10,10,10,.9);
+  padding:25px;
+  border-radius:12px;
+  transition:.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card h3{
+  color:#1da1f2;
+}
+
+.card a{
+  display:inline-block;
+  margin-top:12px;
+  color:#1da1f2;
+  text-decoration:none;
+}
+
+/* -------- IMAGE -------- */
+.image-box{
+  text-align:center;
+  margin:80px 0;
+}
+
+.image-box img{
+  width:85%;
+  max-width:850px;
+  border-radius:16px;
+  box-shadow:0 0 40px rgba(0,0,0,.9);
+}
+
+/* -------- FOOTER -------- */
+footer{
+  text-align:center;
+  padding:50px 20px;
+  background:rgba(0,0,0,.75);
+  color:#aaa;
+  font-size:14px;
+}
+
+/* -------- ANIMATION -------- */
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(40px)}
+  to{opacity:1; transform:translateY(0)}
+}
+</style>
+
+<script>
+let fa=true;
+function toggleLang(){
+  fa=!fa;
+  document.getElementById("title").innerText =
+    fa ? "پروژه معرفی منابع مهندسی هوافضا"
+       : "Aerospace Engineering Reference Project";
+
+  document.getElementById("desc").innerText =
+    fa ? "پروژه دانشگاهی الهام‌گرفته از SpaceX"
+       : "University project inspired by SpaceX";
+
+  document.getElementById("objective").innerText =
+    fa ? "این پروژه با هدف معرفی کتاب‌های مرجع مهندسی هوافضا برای دانشجویان طراحی شده است."
+       : "This project introduces key aerospace engineering reference books.";
+}
+</script>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">AEROSPACE</div>
+  <button onclick="toggleLang()">FA / EN</button>
+</nav>
+
+<section class="hero">
+  <h1 id="title">پروژه معرفی منابع مهندسی هوافضا</h1>
+  <p id="desc">پروژه دانشگاهی الهام‌گرفته از SpaceX</p>
+</section>
+
+<div class="section">
+  <h2>🎓 هدف پروژه</h2>
+  <p id="objective">
+    این پروژه با هدف معرفی کتاب‌های مرجع مهندسی هوافضا برای دانشجویان طراحی شده است.
+  </p>
+</div>
+
+<div class="image-box">
+  <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d" alt="Rocket">
+</div>
+
+<div class="section">
+  <h2>📚 Aerospace Reference Books</h2>
+
+  <div class="books">
+    <div class="card">
+      <h3>Fundamentals of Aerodynamics</h3>
+      <p>John D. Anderson</p>
+      <a href="#">📥 Download PDF</a>
+    </div>
+
+    <div class="card">
+      <h3>Aircraft Structures</h3>
+      <p>T.H.G. Megson</p>
+      <a href="#">📥 Download PDF</a>
+    </div>
+
+    <div class="card">
+      <h3>Rocket Propulsion Elements</h3>
+      <p>Sutton</p>
+      <a href="#">📥 Download PDF</a>
+    </div>
+
+    <div class="card">
+      <h3>Spacecraft Dynamics and Control</h3>
+      <p>Marcel J. Sidi</p>
+      <a href="#">📥 Download PDF</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  طراحی شده توسط <strong>فرمانده آروین</strong><br>
+  برای <strong>Kermanshah University of Technology</strong> 🚀
+</footer>
+
+</body>
+</html>
